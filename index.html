@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud Stream</title>
+<style>
+body{
+    background:#000;
+    font-family:Arial,sans-serif;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+.container{width:90%;max-width:900px;}
+.box{
+    border:2px solid #00aaff;
+    padding:20px;
+    margin:15px 0;
+    border-radius:10px;
+    color:white;
+}
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    background:#111;
+    color:white;
+    border:2px solid #00aaff;
+}
+button{
+    padding:10px 20px;
+    background:#111;
+    color:white;
+    border:2px solid #00aaff;
+    cursor:pointer;
+}
+#main{display:none;}
+a.download{
+    display:inline-block;
+    padding:12px 20px;
+    color:white;
+    text-decoration:none;
+    border:2px solid #00aaff;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div id="login">
+<div class="box"><h2>Login</h2></div>
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+
+<div id="main">
+<div class="box"><h1>CLOUD STREAM</h1></div>
+
+<div class="box">
+CloudStream is such a platform where you can watch any movie and web series for free without any payment.
+All movies, web series, anime, and K-dramas from all over the world are available here.<br><br>
+Made by - Arya Pratap Singh
+</div>
+
+<div class="box">
+<a class="download" href="Cloudstream_Pro.apk" download>Download APK</a>
+</div>
+</div>
+
+</div>
+
+<script>
+function login(){
+    if(document.getElementById('user').value==="Cloudstream" &&
+       document.getElementById('pass').value==="Cloudstream"){
+        document.getElementById('login').style.display="none";
+        document.getElementById('main').style.display="block";
+    }else{
+        alert("Wrong Username or Password");
+    }
+}
+</script>
+</body>
+</html>
